@@ -17,3 +17,6 @@ https://jsarbada.wordpress.com/2019/02/05/destructuring-with-ruby/
 Speculative Generality: Follow the principle of YAGNI ('You ain't gonna need it'). New devs often waste time thinking of all the ways they might "generalize" their code so that it's easy to make this change or that change, so that they can support all sorts of new features easily, etc., etc. This can result in a very complicated design, before any business need for those features even exists.
 
 https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it
+
+HTML SEMANTIC
+http://html5doctor.com/downloads/h5d-sectioning-flowchart.png
